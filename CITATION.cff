@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Multi-Provider Voice Pipeline with Lazy Key Routing"
+abstract: >-
+  A Technical Defensive Publication describing a real-time voice-agent pipeline
+  in which speech-to-text, language-model, and text-to-speech providers are each
+  selected at call time from a registry based on a per-persona configuration;
+  provider credentials are resolved lazily through a configuration bridge (never
+  eagerly loaded into the process environment) with a memoized loader and an
+  environment-variable fall-back; each pipeline instance is stateless and scoped
+  to a single live call (destroyed on hang-up); and three independent latency
+  measurements (STT-ms, brain-LLM-ms, TTS-ms) plus a round-trip total are emitted
+  for per-stage SLA attribution. Published as public prior art under AGPL-3.0-or-later.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-25"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - voice-ai
+  - speech-to-text
+  - text-to-speech
+  - multi-tenant
+  - latency-telemetry
+  - ai-agents

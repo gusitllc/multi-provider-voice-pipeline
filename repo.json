@@ -1,0 +1,16 @@
+{
+  "name": "multi-provider-voice-pipeline",
+  "description": "Defensive publication: real-time voice agent pipeline with call-time lazy key routing, per-persona provider selection, and three-stage latency telemetry.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "voice-ai",
+    "speech-to-text",
+    "text-to-speech",
+    "multi-tenant",
+    "latency-telemetry"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

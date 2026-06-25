@@ -1,0 +1,13 @@
+{
+  "name": "multi-provider-voice-pipeline",
+  "version": "1.0.0",
+  "description": "Clean-room, illustrative reference implementation for the defensive publication: Multi-Provider Voice Pipeline with Lazy Key Routing.",
+  "type": "commonjs",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node src/demo.js"
+  }
+}
